@@ -1,0 +1,13 @@
+# Dados brutos
+amazonDS/
+
+# Saídas geradas
+base_granular.csv
+final_relatory.csv
+
+# Ambiente Python/UV
+.venv/
+__pycache__/
+*.pyc
+.python-version
+.idea/
